@@ -1,6 +1,6 @@
 # US Product Management Jobs
 
-Open product management roles at US employers: 105 product management roles at 79 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=product-management).** Last updated 2026-11-28.
+Open product management roles at US employers: 105 product management roles at 79 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=product-management).** Last updated 2026-11-29.
 
 All 105 are listed below. Browse the newest on [warmada.com/jobs/product-management](https://warmada.com/jobs/product-management?utm_source=github&utm_medium=list&utm_campaign=product-management).
 
