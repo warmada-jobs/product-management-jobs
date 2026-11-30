@@ -1,16 +1,16 @@
 # US Product Management Jobs
 
-Open product management roles at US employers: 105 product management roles at 79 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=product-management).** Last updated 2026-11-29.
+Open product management roles at US employers: 96 product management roles at 73 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=product-management).** Last updated 2026-11-30.
 
-All 105 are listed below. Browse the newest on [warmada.com/jobs/product-management](https://warmada.com/jobs/product-management?utm_source=github&utm_medium=list&utm_campaign=product-management).
+All 96 are listed below. Browse the newest on [warmada.com/jobs/product-management](https://warmada.com/jobs/product-management?utm_source=github&utm_medium=list&utm_campaign=product-management).
 
-**By city:** New York (30) · San Francisco (21) · Seattle (1) · Boston (3) · Chicago (2) · Los Angeles (1) · Atlanta (2) · Remote (20) · Elsewhere in the US (25)
+**By city:** New York (26) · San Francisco (18) · Seattle (1) · Boston (3) · Chicago (2) · Atlanta (2) · Remote (19) · Elsewhere in the US (25)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a product management role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (30)
+## New York (26)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -40,12 +40,8 @@ A bad listing? Email hello@warmada.com with the link.
 | [Horizon3](https://warmada.com/companies/horizon3?utm_source=github&utm_medium=list&utm_campaign=product-management) | Sr. Manager, Product Management, Hack, Fix, Verify Experience | New York City, NY | Nov 18 | [Apply](https://jobs.ashbyhq.com/horizon3ai/0505d46e-a8fe-45c1-aa9b-f0dcf9146c3a) · [Find the hiring manager](https://warmada.com/job/horizon3-sr-manager-product-management-hack-fix-verify-experience-b8cf6c82-76af-46f4-becd-5440dbac23c7?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Manager, Financial Connections | SSF, Seattle, NYC, Chicago, Toronto | Nov 17 | [Apply](https://stripe.com/jobs/search?gh_jid=8384434) · [Find the hiring manager](https://warmada.com/job/stripe-product-manager-financial-connections-a8e2f09b-64eb-4d11-b55c-0feae45684a6?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=product-management) | Staff Product Manager, Prediction Markets | Menlo Park, CA; New York, NY | Nov 17 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8384079?t=gh_src=&gh_jid=8384079) · [Find the hiring manager](https://warmada.com/job/robinhood-staff-product-manager-prediction-markets-38ffdce6-de17-49c5-a492-46f8e27e662c?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Justworks](https://warmada.com/companies/justworks?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Product Manager, Activation | New York, New York | Nov 16 | [Apply](https://boards.greenhouse.io/justworks/jobs/8356649?gh_jid=8356649) · [Find the hiring manager](https://warmada.com/job/justworks-senior-product-manager-activation-6dc5dda9-d1a2-4237-bd0a-ee4b7c557034?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=product-management) | Data Product Manager | New York City | Nov 16 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8359866) · [Find the hiring manager](https://warmada.com/job/fanduel-data-product-manager-628a2493-8c65-423f-9f25-cc48bea9bc27?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Gusto](https://warmada.com/companies/gusto?utm_source=github&utm_medium=list&utm_campaign=product-management) | Principal Product Manager, Pricing &amp; Packaging | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | Nov 16 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8346795) · [Find the hiring manager](https://warmada.com/job/gusto-principal-product-manager-pricing-and-packaging-e8a9a064-9f6b-41ab-9753-f598b8d92830?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| GovWell | Founding Product Manager | New York, NY | Nov 16 | [Apply](https://jobs.ashbyhq.com/GovWell/e67d6bac-48f6-4384-8daf-fb5bbe626a66) · [Find the hiring manager](https://warmada.com/job/govwell-founding-product-manager-00d0f62b-7be8-4687-83ee-8950bacda721?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
-## San Francisco (21)
+## San Francisco (18)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -67,9 +63,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Fieldguide](https://warmada.com/companies/fieldguide?utm_source=github&utm_medium=list&utm_campaign=product-management) | Principal/Staff Product Manager, Platform | San Francisco, CA or Remote (USA) | Nov 18 | [Apply](https://jobs.ashbyhq.com/fieldguide/1af06692-6e49-4e7c-bb5c-6a060d2d8eea) · [Find the hiring manager](https://warmada.com/job/fieldguide-principal-staff-product-manager-platform-ea37cb79-5495-401b-b71b-7ac46f1b804c?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Pinterest](https://warmada.com/companies/pinterest?utm_source=github&utm_medium=list&utm_campaign=product-management) | Director, Product Management - Personalization &amp; Marketplace | Palo Alto, CA, US; San Francisco, CA, US; Seattle, WA, US; Los Angeles, CA, US | Nov 18 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8274384) · [Find the hiring manager](https://warmada.com/job/pinterest-director-product-management-personalization-and-marketplace-f07ecff7-9d5f-49a4-a6eb-30efb1ceee7a?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Langchain](https://warmada.com/companies/langchain?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Manager, Monetization | San Francisco, CA | Nov 17 | [Apply](https://jobs.ashbyhq.com/langchain/86ba410e-2625-41e4-b430-3f0d7c7477a5) · [Find the hiring manager](https://warmada.com/job/langchain-product-manager-monetization-f4f1161e-7bed-4cc2-9d50-9d3098967761?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Mercor](https://warmada.com/companies/mercor?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Manager, Applied AI | San Francisco | Nov 16 | [Apply](https://jobs.ashbyhq.com/mercor/7581deeb-ffee-463c-a2cd-e86181655ff3) · [Find the hiring manager](https://warmada.com/job/mercor-product-manager-applied-ai-290f8e88-4f02-45c4-b4dd-cd720424dd5e?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Assort Health](https://warmada.com/companies/assort-health?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Manager, AI Agents | San Francisco | Nov 16 | [Apply](https://jobs.ashbyhq.com/assorthealth/57060bfc-6c78-447f-b701-b382f9ee8ae6) · [Find the hiring manager](https://warmada.com/job/assort-health-product-manager-ai-agents-a3a273e7-e13d-4ce4-8575-4d1c335517dc?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Assort Health](https://warmada.com/companies/assort-health?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Product Manager, AI Agents | San Francisco | Nov 16 | [Apply](https://jobs.ashbyhq.com/assorthealth/79c72fb7-e53e-4827-a647-dba65fbcf19e) · [Find the hiring manager](https://warmada.com/job/assort-health-senior-product-manager-ai-agents-064037be-47f8-4730-94cf-c130d31af8d3?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
 ## Seattle (1)
 
@@ -92,12 +85,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Fin](https://warmada.com/companies/fin?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Forward Deployed Product Manager (Chicago) | Chicago, Illinois | Nov 25 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/8417296) · [Find the hiring manager](https://warmada.com/job/fin-senior-forward-deployed-product-manager-chicago-62a77d68-8c92-488c-81df-eeb99a7b2438?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [84.51°](https://warmada.com/companies/84-51?utm_source=github&utm_medium=list&utm_campaign=product-management) | Lead Product Manager, Data Strategy Engagement (P4657) | Cincinnati, OH; Chicago, IL | Nov 17 | [Apply](https://job-boards.greenhouse.io/8451/jobs/8947178002) · [Find the hiring manager](https://warmada.com/job/84-51-lead-product-manager-data-strategy-engagement-p4657-c07e5db6-25d0-4e17-b909-9bf70d4622d0?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
-## Los Angeles (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=product-management) | Global Product Manager | Los Angeles, CA | Nov 16 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/ed0a5f63-d8b4-48de-bac4-8f516f40878b) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-global-product-manager-eac86cf6-24df-4066-8a45-34c936a679df?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-
 ## Atlanta (2)
 
 | Company | Role | Location | Posted | Links |
@@ -105,7 +92,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Data Product Manager | Atlanta, Georgia, United States | Nov 24 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8414034) · [Find the hiring manager](https://warmada.com/job/fanduel-senior-data-product-manager-472ca234-9608-4b0d-bf3a-7fdc912689e4?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=product-management) | Data Product Manager | Atlanta, Georgia, United States | Nov 24 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8414032) · [Find the hiring manager](https://warmada.com/job/fanduel-data-product-manager-4a85129f-6289-417b-8828-f8cdfb421e79?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
-## Remote (20)
+## Remote (19)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -128,7 +115,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Samsara](https://warmada.com/companies/samsara?utm_source=github&utm_medium=list&utm_campaign=product-management) | Director, AI Product Management (GTM) | Remote - US | Nov 17 | [Apply](https://www.samsara.com/company/careers/roles/8300773?gh_jid=8300773) · [Find the hiring manager](https://warmada.com/job/samsara-director-ai-product-management-gtm-e6434c3f-d66c-44ca-a584-53efe909be34?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Twilio](https://warmada.com/companies/twilio?utm_source=github&utm_medium=list&utm_campaign=product-management) | Staff Product Manager | Remote - US | Nov 17 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8393928) · [Find the hiring manager](https://warmada.com/job/twilio-staff-product-manager-42622179-834a-4fe4-8f45-5d6e99b3fbcb?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Human Interest](https://warmada.com/companies/human-interest?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Manager - AI Augmented | United States, Remote | Nov 17 | [Apply](https://job-boards.greenhouse.io/humaninterest/jobs/8357115) · [Find the hiring manager](https://warmada.com/job/human-interest-product-manager-ai-augmented-2d678d29-b88c-41d6-8a4e-6d206b83d04f?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [6sense](https://warmada.com/companies/6sense?utm_source=github&utm_medium=list&utm_campaign=product-management) | Sr. Product Manager | United States, Remote | Nov 16 | [Apply](https://boards.greenhouse.io/6sense/jobs/8352600?gh_jid=8352600) · [Find the hiring manager](https://warmada.com/job/6sense-sr-product-manager-64e053af-8f6c-49d8-a242-1f7d50f55ccc?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
 ## Elsewhere in the US (25)
 
@@ -153,7 +139,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Red Ventures](https://warmada.com/companies/red-ventures?utm_source=github&utm_medium=list&utm_campaign=product-management) | Group AI Product Manager \| Agentic Delivery | Charlotte, NC | Nov 23 | [Apply](https://www.redventures.com/careers/positions/open?gh_jid=8406322) · [Find the hiring manager](https://warmada.com/job/red-ventures-group-ai-product-manager-agentic-delivery-2648268c-feb6-46e6-b3e8-782663c8de2e?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | Onbe | Associate Product Manager | Plano, Texas, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/onbe/jobs/4731257006) · [Find the hiring manager](https://warmada.com/job/onbe-associate-product-manager-6308b698-faad-4df9-b82b-971c4a531a62?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Prove](https://warmada.com/companies/prove?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Product Manager, Verified Audience | United States | Nov 19 | [Apply](https://job-boards.greenhouse.io/prove/jobs/6251724004) · [Find the hiring manager](https://warmada.com/job/prove-senior-product-manager-verified-audience-7ff2be84-4837-47cd-971f-678ce1c4d7cf?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Replicant](https://warmada.com/companies/replicant?utm_source=github&utm_medium=list&utm_campaign=product-management) | Staff Product Manager | United States | Nov 18 | [Apply](https://jobs.ashbyhq.com/Replicant/2eb03584-5172-4972-8223-d804f820a4d9) · [Find the hiring manager](https://warmada.com/job/replicant-staff-product-manager-65b3cdc9-5e72-48cc-8c40-e9c333738920?utm_source=github&utm_medium=list&utm_campaign=product-management) |
+| Replicant | Staff Product Manager | United States | Nov 18 | [Apply](https://jobs.ashbyhq.com/Replicant/2eb03584-5172-4972-8223-d804f820a4d9) · [Find the hiring manager](https://warmada.com/job/replicant-staff-product-manager-65b3cdc9-5e72-48cc-8c40-e9c333738920?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=product-management) | Staff Product Manager, AI | Bellevue, WA; Menlo Park, CA | Nov 18 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579) · [Find the hiring manager](https://warmada.com/job/robinhood-staff-product-manager-ai-e879ac21-3d17-4d14-9f9b-2445d2b71cf4?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [PsiQuantum](https://warmada.com/companies/psiquantum?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Product Manager, Quantum Applications Research | Palo Alto, California | Nov 18 | [Apply](https://www.psiquantum.com/apply?gh_jid=8044780003) · [Find the hiring manager](https://warmada.com/job/psiquantum-senior-product-manager-quantum-applications-research-3ffd63f1-495f-42cf-895e-61bdf3c518db?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | Tulip Interfaces | Product Manager | Somerville, MA | Nov 17 | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8149590003) · [Find the hiring manager](https://warmada.com/job/tulip-interfaces-product-manager-cb17bc5f-e04c-4546-b620-e1a94bc26678?utm_source=github&utm_medium=list&utm_campaign=product-management) |
