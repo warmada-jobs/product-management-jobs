@@ -1,10 +1,10 @@
 # US Product Management Jobs
 
-Open product management roles at US employers: 114 product management roles at 80 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=product-management).** Last updated 2026-12-05.
+Open product management roles at US employers: 112 product management roles at 78 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=product-management).** Last updated 2026-12-06.
 
-All 114 are listed below. Browse the newest on [warmada.com/jobs/product-management](https://warmada.com/jobs/product-management?utm_source=github&utm_medium=list&utm_campaign=product-management).
+All 112 are listed below. Browse the newest on [warmada.com/jobs/product-management](https://warmada.com/jobs/product-management?utm_source=github&utm_medium=list&utm_campaign=product-management).
 
-**By city:** New York (33) · San Francisco (22) · Seattle (3) · Boston (1) · Austin (1) · Chicago (1) · Los Angeles (1) · Atlanta (2) · Remote (20) · Elsewhere in the US (30)
+**By city:** New York (33) · San Francisco (21) · Seattle (2) · Boston (1) · Austin (1) · Chicago (1) · Los Angeles (1) · Atlanta (2) · Remote (20) · Elsewhere in the US (30)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a product management role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -48,7 +48,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Asana](https://warmada.com/companies/asana?utm_source=github&utm_medium=list&utm_campaign=product-management) | Staff Product Manager, Reporting | New York City | Nov 23 | [Apply](https://www.asana.com/jobs/apply/8338204?gh_jid=8338204) · [Find the hiring manager](https://warmada.com/job/asana-staff-product-manager-reporting-c8021481-07cd-4f93-915e-f0d742edab26?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Assembled](https://warmada.com/companies/assembled?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Manager, Workforce Planning | New York City, NY | Nov 23 | [Apply](https://jobs.ashbyhq.com/assembledhq/23f7307a-69c0-40b1-a54f-49b1f18762bb) · [Find the hiring manager](https://warmada.com/job/assembled-product-manager-workforce-planning-22f37526-0262-4a4d-9d37-f7386f1a580d?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
-## San Francisco (22)
+## San Francisco (21)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -73,15 +73,13 @@ A bad listing? Email hello@warmada.com with the link.
 | [AKASA](https://warmada.com/companies/akasa?utm_source=github&utm_medium=list&utm_campaign=product-management) | Staff Product Manager | San Francisco, CA, USA | Nov 24 | [Apply](https://jobs.ashbyhq.com/akasa/9cd84cb6-9a17-4a44-b4a0-4b2f4dbcebc8) · [Find the hiring manager](https://warmada.com/job/akasa-staff-product-manager-8fa55173-1700-4667-99d4-9080f7413733?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Taskrabbit](https://warmada.com/companies/taskrabbit?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Product Manager | San Francisco, California, United States | Nov 24 | [Apply](https://job-boards.greenhouse.io/taskrabbit/jobs/8393506) · [Find the hiring manager](https://warmada.com/job/taskrabbit-senior-product-manager-71c94489-5d18-4b12-ba49-359630435279?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | [Mercor](https://warmada.com/companies/mercor?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Lead, Enterprise AI | San Francisco | Nov 23 | [Apply](https://jobs.ashbyhq.com/mercor/37e45d1d-0905-4cf9-baed-e59af2a2087b) · [Find the hiring manager](https://warmada.com/job/mercor-product-lead-enterprise-ai-460cebc7-0f21-4454-9e50-a6f3dc8b6c5a?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Mixpanel](https://warmada.com/companies/mixpanel?utm_source=github&utm_medium=list&utm_campaign=product-management) | Senior Product Manager - AI Engine | San Francisco | Nov 23 | [Apply](https://job-boards.greenhouse.io/mixpanel/jobs/8406662) · [Find the hiring manager](https://warmada.com/job/mixpanel-senior-product-manager-ai-engine-5a51a7b5-c45c-4862-968a-882e71a5b7c0?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
-## Seattle (3)
+## Seattle (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Coupang](https://warmada.com/companies/coupang?utm_source=github&utm_medium=list&utm_campaign=product-management) | Group Product Manager | Mountain View, USA; Seattle, USA | Dec 3 | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=8168817) · [Find the hiring manager](https://warmada.com/job/coupang-group-product-manager-fba1ad50-6d73-4e85-b17f-d62028b17180?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 | Outreach | Senior Product Manager, Conversation Intelligence | Seattle, WA | Dec 2 | [Apply](https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993) · [Find the hiring manager](https://warmada.com/job/outreach-senior-product-manager-conversation-intelligence-e3693b84-0433-4826-9d03-aba411527998?utm_source=github&utm_medium=list&utm_campaign=product-management) |
-| [Possible Finance](https://warmada.com/companies/possible-finance?utm_source=github&utm_medium=list&utm_campaign=product-management) | Product Lead, Cash Access | Seattle, WA | Nov 22 | [Apply](https://jobs.ashbyhq.com/possible-finance/14fb7445-74df-4cea-ba2d-4d68ff126cb3) · [Find the hiring manager](https://warmada.com/job/possible-finance-product-lead-cash-access-e81e522e-d7dd-40e8-8d47-dc57d8ee9579?utm_source=github&utm_medium=list&utm_campaign=product-management) |
 
 ## Boston (1)
 
